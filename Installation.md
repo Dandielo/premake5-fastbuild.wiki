@@ -17,11 +17,12 @@ fbcompilers {
         system = "windows", -- The compilers target machine (eg. windows, linux, etc).
         architecture = "x86_64", -- The compilers target architecture (eg. x86, x64)
         path = ".fbuild/compilers/msc64.bff" -- The file with the compiler struct definition
-    }
+    }, -- More available compilers...
 }
 ```
 
-After that is done the given compiler file should define a struct which is named in the following way `platform_{system}_{architecture}` (just like in the fbcompilers function it was registered) 
+After that is done the given compiler file should define a struct which is named in the following way `platform_{system}_{architecture}`, where the `{system}` and `{architecture}` values are equal to values provided in the `fbcompilers` function.
+
 
 ```fastbuild 
 .platform_windows_x86_64 = 
