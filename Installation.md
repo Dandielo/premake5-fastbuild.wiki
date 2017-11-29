@@ -8,7 +8,7 @@ The simplest way to install this module is to follow the steps below:
 ### Prerequisites 
 As because it's a bit too hard to create a compiler discovery function for each fastbuild supported compiler this module requires you to provide a ``bff`` file which will define one structure for a given compiler. 
 
-Registering a compilers can be done with the following function in premake's global scope.
+Registering a compiler can be done with the following function in premake's global scope.
 
 ```lua
 fbcompilers { 
@@ -21,5 +21,13 @@ fbcompilers {
 }
 ```
 
+After that is done the given compiler file should define a struct which is named in the following way `platform_{system}_{architecture}` (just like in the fbcompilers function it was registered) 
 
-Next you need to define compilers that will be available for use with the ``fbcompilers`` function. 
+```fastbuild 
+.platform_windows_x86_64 = 
+[
+    Using( .msc64_CompilerOptions )
+    Using( .msc64_LinkerOptions )
+    Using( .msc64_LibrarianOptions )
+]
+```
