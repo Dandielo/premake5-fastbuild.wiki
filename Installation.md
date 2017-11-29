@@ -21,6 +21,7 @@ fbcompilers {
 }
 ```
 
+---
 After that is done the given compiler file should define a struct which is named in the following way `platform_{system}_{architecture}`, where the `{system}` and `{architecture}` values are equal to values provided in the `fbcompilers` function.
 
 
