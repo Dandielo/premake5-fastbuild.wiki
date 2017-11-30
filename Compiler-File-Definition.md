@@ -18,6 +18,11 @@ The `{system}` refers to premake5's `system` function, which defines the system 
 Both functions need to be set in your premake5 configuration explicitly to make sure this module can find a valid compiler for each configuration. _(either globally or for each configuration)_
  
 ### Some examples 
-If you are targeting both windows 32 and 64 bit systems you should provide two files with structures named `platform_windows_x86` and `platform_windows_x86_64`.
+If you are targeting Windows for both 32 and 64 bit you should provide two files with structures named `platform_windows_x86` and `platform_windows_x86_64`.
 
+and define in your main premake5.lua file these values 
+```lua
+system "windows"
+architecture "x86_64"
+```
 
