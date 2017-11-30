@@ -17,6 +17,15 @@ The `{system}` refers to premake5's `system` function, which defines the system 
 
 Both functions need to be set in your premake5 configuration explicitly to make sure this module can find a valid compiler for each configuration. _(either globally or for each configuration)_
  
+---
+The defined structure needs to have 6 key-value pairs defined:
+* For compilation: `.Compiler` and `.CompilerOptions`, required are at least input and output arguments for [object lists](http://www.fastbuild.org/docs/functions/objectlist.html). 
+* For linking executables: `.Linker` and `.LinkerOptions` required are at least input and output arguments for [executables](http://www.fastbuild.org/docs/functions/executable.html) or [dlls](http://www.fastbuild.org/docs/functions/dll.html).
+* For linking libraries: `.Librarian` and `.LibrarianOptions` required are at least input and output arguments for [libraries](http://www.fastbuild.org/docs/functions/library.html).
+
+---
+An example file can be found here.
+
 ### Some examples 
 If you are targeting Windows for both 32 and 64 bit you should provide two files with structures named `platform_windows_x86` and `platform_windows_x86_64`.
 
