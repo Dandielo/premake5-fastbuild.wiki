@@ -6,7 +6,7 @@ The simplest way to install this module is to follow the steps below:
 * Add in your main premake5.lua file the following line ``require "fastbuild"``
 
 ### Prerequisites 
-As because it's a bit too hard to create a compiler discovery function for each fastbuild supported compiler this module requires you to provide a ``bff`` file which will define one structure for a given compiler. 
+As because it's too much work create a compiler discovery function for each fastbuild supported compiler this module requires you to provide all available compilers. Such a compiler should be defined in a separate file. More can be found [here](Compiler-File-Definition).
 
 Registering a compiler can be done with the following function in premake's global scope.
 
