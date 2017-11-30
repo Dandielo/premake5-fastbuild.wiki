@@ -13,7 +13,11 @@ So in the end we get the following structure template `.platform_{system}_{archi
 
 _**Note:** The 'platform' prefix does not refer to a premake 'platform', because the later is just a configuration construct._
 
-The `{system}` refers to premake5's `system` function, which defines the system for which a particular configuration will be compiled, and the `{architecture}` should be the same value which is used for premake5's `architecture` function. 
+The `{system}` refers to premake5's `system` function, which defines the system for which a particular configuration will be compiled, and the `{architecture}` should be the same value used for premake5's `architecture` function. 
 
 Both functions need to be set in your premake5 configuration explicitly to make sure this module can find a valid compiler for each configuration. _(either globally or for each configuration)_
  
+### Some examples 
+If you are targeting both windows 32 and 64 bit systems you should provide two files with structures named `platform_windows_x86` and `platform_windows_x86_64`.
+
+
