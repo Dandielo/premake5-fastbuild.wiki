@@ -7,3 +7,21 @@ The generated fastbuild target will have the following name ``{workspace_name}_s
 
 #### --fb-cache-path=PATH
 Sets the ``.CachePath`` entry in the Settings section in the fastbuild ``{workspace}.wks.bff`` file. This can be used instead of setting the ``FASTBUILD_CACHE_PATH`` enviroment variable. 
+
+#### --fb-unity-builds
+Enables the generation of fastbuild `Unity` functions which are then passed to the `ObjectList` function. 
+
+Just the use of this param however is not sufficient, a project which should be enabled for Unity builds should also have the `FBUnityBuild` flag set. 
+
+```lua 
+project "BazProject"
+    --- ...
+    flags { "FBUnityBuild" }
+```
+
+Additionally you can disable Unity builds for certain files compiling them normally using the `FBUnityBuildDisabled` flag. 
+
+```lua 
+filter { "files:foo.cpp" }
+    flags { "FBUnityBuildDisabled" }
+```
