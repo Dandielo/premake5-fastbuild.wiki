@@ -22,7 +22,7 @@ The defined structure needs to have 6 key-value pairs defined:
 * For linking executables: `.Linker` and `.LinkerOptions` required are at least input and output arguments for [executables](http://www.fastbuild.org/docs/functions/executable.html) or [dlls](http://www.fastbuild.org/docs/functions/dll.html).
 * For linking libraries: `.Librarian` and `.LibrarianOptions` required are at least input and output arguments for [libraries](http://www.fastbuild.org/docs/functions/library.html).
 
-_**Note:** An example file for a vs2017'like compilator can be found here._
+_**Note:** An example file for a vs2017'like compilator can be found [here](https://gist.github.com/Dandielo/480f0306c5a635f707f30278a367df98)._
 
 ### Some examples 
 If you are targeting Windows for both 32 and 64 bit you should provide two files with structures named `platform_windows_x86` and `platform_windows_x86_64`.
