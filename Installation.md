@@ -27,8 +27,9 @@ After that is done the given compiler file should define a struct which is named
 The structure needs to have 6 keys defined to be used properly by this module:
 * For compilation: `.Compiler` and `.CompilerOptions`, required are input and output arguments for [object lists](http://www.fastbuild.org/docs/functions/objectlist.html). 
 * For linking executables: `.Linker` and `.LinkerOptions` required are input and output arguments for [executables](http://www.fastbuild.org/docs/functions/executable.html) or [dlls](http://www.fastbuild.org/docs/functions/dll.html).
-* For linking libraries: `.Librarian` and `.LibrarianOptions` required are input and output arguments for [libraries](http://www.fastbuild.org/docs/functions/library.html) (.LibrarianOptions only).
+* For linking libraries: `.Librarian` and `.LibrarianOptions` required are input and output arguments for [libraries](http://www.fastbuild.org/docs/functions/library.html).
 
+---
 ```fastbuild 
 .platform_windows_x86_64 = 
 [
