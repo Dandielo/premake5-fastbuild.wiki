@@ -13,6 +13,7 @@ So in the end we get the following structure template `.platform_{system}_{archi
 
 _**Note:** The 'platform' prefix does not refer to a premake 'platform', because the later is just a configuration construct._
 
+The `{system}` refers to premake5's `system` function, which defines the system for which a particular configuration will be compiled, and the `{architecture}` should be the same value which is used for premake5's `architecture` function. 
 
+Both functions need to be set in your premake5 configuration explicitly to make sure this module can find a valid compiler for each configuration. _(either globally or for each configuration)_
  
-Because how premake5 treats **'platforms'** in general the 
