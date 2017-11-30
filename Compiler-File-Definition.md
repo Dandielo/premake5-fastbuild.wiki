@@ -11,7 +11,7 @@ The structure name needs to start with the 'platform' prefix followed by the `sy
 
 So in the end we get the following structure template `.platform_{system}_{architecture}`. 
 
-**Note: The 'platform' prefix does not refer to a premake 'platform', because the later is just a configuration construct.**
+_**Note:** The 'platform' prefix does not refer to a premake 'platform', because the later is just a configuration construct._
 
 
  
