@@ -1,3 +1,4 @@
+Available options to use with premake5. 
 
 #### --fb-vstudio 
 Whith this option you can generate FastBuild targets which can be used to generate a Visual Studio soluton which uses FastBuild instead of the default compiler.
