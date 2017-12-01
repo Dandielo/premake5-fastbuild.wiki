@@ -16,11 +16,12 @@ fbcompilers {
         name = "msc64", -- Name for logging purposes 
         system = "windows", -- The compilers target machine (eg. windows, linux, etc).
         architecture = "x86_64", -- The compilers target architecture (eg. x86, x64)
+        toolset = "v141", -- The compiler toolset to be used (needed on 'windows' systems)
         path = ".fbuild/compilers/msc64.bff" -- The file with the compiler struct definition
     }, -- More available compilers...
 }
 ```
 
-After that is done the given compiler file should define a struct which is named in the following way `platform_{system}_{architecture}`, where the `{system}` and `{architecture}` values are equal to values provided in the `fbcompilers` function.
+After that is done the given compiler file should define a struct which is named in the following way `platform_{system}_{architecture}_{toolset}`, where the `{system}`, `{architecture}` and `{toolset}` values are equal to values provided in the `fbcompilers` function.
 
 
